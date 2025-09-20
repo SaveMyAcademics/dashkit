@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urban Issues 🏙️🚦 (IGCSE)</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e3f2fd;
+    color: #0d47a1;
+    margin: 0;
+    padding: 0;
+  }
+  header {
+    background-color: #1565c0;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+  }
+  header nav a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  header nav a.active {
+    text-decoration: underline;
+  }
+  main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+  }
+  h1, h2 {
+    color: #1565c0;
+  }
+  h3 {
+    color: #1976d2;
+    margin-top: 20px;
+  }
+  h4 {
+    color: #42a5f5;
+    margin-top: 15px;
+  }
+  p, ul, li {
+    line-height: 1.6;
+    margin: 6px 0;
+  }
+  code {
+    background: #bbdefb;
+    padding: 2px 4px;
+    border-radius: 3px;
+  }
+  .progress-check {
+    margin-top: 30px;
+    padding: 20px;
+    background: #bbdefb;
+    border-radius: 10px;
+  }
+  .progress-check label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+  }
+  .progress-check input {
+    width: 100%;
+    padding: 5px;
+    font-size: 1rem;
+  }
+  .progress-check button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: #1565c0;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  .progress-check button:hover {
+    background: #42a5f5;
+  }
+  .feedback {
+    margin-top: 10px;
+    font-weight: bold;
+    white-space: pre-wrap;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>IGCSE Geography 🌍</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="geo.html" class="active">Geography</a>
+  </nav>
+</header>
+
+<main>
+<h2>Urban Issues 🏙️🚦 (IGCSE)</h2>
+
+<h3>1. Urbanization</h3>
+<ul>
+  <li><strong>Definition:</strong> Increase in proportion of people living in towns and cities.</li>
+  <li><strong>Causes:</strong> Rural → urban migration, natural increase, industrialization, globalization.</li>
+  <li><strong>Exam tip:</strong> Link urbanization → city growth → challenges.</li>
+</ul>
+
+<h3>2. Urban Challenges</h3>
+<h4>A. Social Challenges</h4>
+<ul>
+  <li>Housing shortages → slums (e.g., Dharavi, Mumbai).</li>
+  <li>Health problems → poor sanitation, disease.</li>
+  <li>Education → overcrowded schools, limited access.</li>
+</ul>
+
+<h4>B. Economic Challenges</h4>
+<ul>
+  <li>Unemployment & informal jobs → low income, instability.</li>
+  <li>Traffic congestion → lost productivity, pollution.</li>
+</ul>
+
+<h4>C. Environmental Challenges</h4>
+<ul>
+  <li>Air pollution → vehicle emissions, factories.</li>
+  <li>Water pollution → sewage, industrial waste.</li>
+  <li>Waste management → landfill overflow, littering.</li>
+  <li>Urban sprawl → loss of farmland, habitats, green spaces.</li>
+</ul>
+<p><strong>Exam tip:</strong> Link cause → effect → example.</p>
+
+<h3>3. Sustainable Cities</h3>
+<ul>
+  <li><strong>Definition:</strong> Meets needs without harming environment or future generations.</li>
+  <li><strong>Strategies:</strong></li>
+  <ul>
+    <li><strong>Transport:</strong> Public transport, cycle lanes, electric buses, congestion charges → reduce traffic & emissions.</li>
+    <li><strong>Housing:</strong> Affordable housing, slum upgrades, energy-efficient buildings.</li>
+    <li><strong>Energy & Water:</strong> Renewable energy, water recycling, rainwater harvesting.</li>
+    <li><strong>Waste Management:</strong> Recycling, composting, landfill reduction.</li>
+    <li><strong>Green Spaces:</strong> Parks, urban forests, community gardens → air quality & recreation.</li>
+  </ul>
+</ul>
+
+<h3>Case Study: Curitiba, Brazil</h3>
+<ul>
+  <li>Integrated bus rapid transit → efficient, low-cost transport.</li>
+  <li>Recycling program → incentivizes waste collection.</li>
+  <li>Green areas → parks double as flood control zones.</li>
+</ul>
+<p><strong>Exam tip:</strong> Include specific examples, link strategies to challenges & impacts on people/environment.</p>
+
+<h3>4. Exam-writing Tips</h3>
+<ul>
+  <li>Distinguish urbanization (process) vs urban issues (problems).</li>
+  <li>Link cause → problem → solution.</li>
+  <li>Use case studies for evidence.</li>
+  <li>Include sustainability strategies and benefits.</li>
+</ul>
+
+<h3>Progress check — Quick Quiz</h3>
+<div class="progress-check">
+  <label for="cause">Name one cause of urbanization.</label>
+  <input type="text" id="cause" placeholder="Type answer">
+
+  <label for="challenge">Give one social, economic, or environmental urban challenge.</label>
+  <input type="text" id="challenge" placeholder="Type answer">
+
+  <label for="strategy">Give one strategy to make cities more sustainable.</label>
+  <input type="text" id="strategy" placeholder="Type answer">
+
+  <button onclick="checkUrban()">Check Answers</button>
+  <div class="feedback" id="feedback"></div>
+</div>
+
+<script>
+function checkUrban() {
+  const cause = document.getElementById('cause').value.toLowerCase();
+  const challenge = document.getElementById('challenge').value.toLowerCase();
+  const strategy = document.getElementById('strategy').value.toLowerCase();
+
+  let feedback = "";
+
+  if(cause.includes("migration") || cause.includes("industrial") || cause.includes("birth") || cause.includes("global")) {
+    if(challenge.includes("slum") || challenge.includes("health") || challenge.includes("traffic") || challenge.includes("pollution") || challenge.includes("waste")) {
+      if(strategy.includes("transport") || strategy.includes("housing") || strategy.includes("green") || strategy.includes("energy") || strategy.includes("water") || strategy.includes("recycling")) {
+        feedback = "✅ All answers are correct! Well done.";
+      }
+    }
+  }
+  if(feedback === "") {
+    feedback = "❌ Some answers are incorrect. Correct examples:\nCause: rural-urban migration, industrialization, natural increase, globalization\nChallenge: slums, traffic, air/water pollution, waste, health issues\nStrategy: public transport, renewable energy, green spaces, recycling, slum upgrades";
+  }
+
+  document.getElementById('feedback').innerText = feedback;
+}
+</script>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economic Development — IGCSE</title>
+<style>
+  body {
+    font-family: 'Arial', sans-serif;
+    background: #f0f4f8;
+    margin: 0;
+    padding: 0;
+    color: #333;
+  }
+
+  header {
+    background: #ff6f61;
+    color: #fff;
+    text-align: center;
+    padding: 25px 10px;
+  }
+  header h1 { margin-bottom: 10px; }
+
+  main { max-width: 1100px; margin: 30px auto; padding: 0 15px; }
+
+  h2 { color: #ff6f61; margin-bottom: 15px; }
+  h3 { color: #2c3e50; margin-top: 20px; }
+
+  .card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 15px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .card:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,0.2); }
+
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+
+  .icon { font-size: 1.5rem; margin-right: 8px; vertical-align: middle; }
+  
+  .exam-tip {
+    background: #ffe5e0;
+    border-left: 4px solid #ff6f61;
+    padding: 12px;
+    margin: 15px 0;
+    font-weight: bold;
+  }
+
+  .progress-check {
+    background: #ffecf0;
+    border: 2px dashed #ff6f61;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 30px;
+  }
+
+  .progress-check label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+  }
+  .progress-check input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  .progress-check button {
+    margin-top: 15px;
+    background: #ff6f61;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  .progress-check button:hover { background: #ff3b2f; }
+
+  .feedback { margin-top: 15px; font-weight: bold; }
+
+</style>
+</head>
+<body>
+
+<header>
+  <h1>IGCSE Geography 🌍</h1>
+  <p>Topic: Economic Development 💰</p>
+</header>
+
+<main>
+  <div class="card">
+    <h2>What is Economic Development?</h2>
+    <p>Economic development is improving wealth, health, and quality of life for a population. Not just income — also access to services, education, and infrastructure.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="icon">📊</span>Indicators of Development</h2>
+    <h3>Economic</h3>
+    <ul>
+      <li>GDP per capita</li>
+      <li>GNI per capita</li>
+      <li>Employment structure: primary, secondary, tertiary sectors</li>
+    </ul>
+    <h3>Social</h3>
+    <ul>
+      <li>Literacy / education</li>
+      <li>Life expectancy</li>
+      <li>Healthcare access</li>
+      <li>Clean water & sanitation</li>
+    </ul>
+    <h3>Demographic</h3>
+    <ul>
+      <li>Population growth rate</li>
+      <li>Infant mortality rate</li>
+    </ul>
+    <div class="exam-tip">Exam tip: Combine economic + social + demographic indicators when describing development.</div>
+  </div>
+
+  <div class="card">
+    <h2><span class="icon">💡</span>Strategies for Development</h2>
+    <ul>
+      <li>Trade – Export-led growth, global markets</li>
+      <li>Aid – Grants/loans for infrastructure, healthcare</li>
+      <li>Investment – FDI, TNCs building factories</li>
+      <li>Industrialization – shift primary → secondary, infrastructure</li>
+      <li>Tourism – natural/cultural attractions</li>
+      <li>Technology & Innovation – ICT, education, skilled workforce</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="icon">🌱</span>Sustainable Development</h2>
+    <p>Meets current needs without compromising future generations.</p>
+    <ul>
+      <li>Economic – stable growth, fair trade</li>
+      <li>Social – healthcare, education, equality</li>
+      <li>Environmental – renewable energy, reduce pollution</li>
+    </ul>
+    <ul>
+      <li>Renewable energy projects</li>
+      <li>Sustainable agriculture</li>
+      <li>Eco-tourism</li>
+      <li>Waste management & recycling</li>
+      <li>Education & empowerment</li>
+    </ul>
+    <div class="exam-tip">Exam tip: Always link economic strategies with social/environmental impacts in LEDCs.</div>
+  </div>
+
+  <div class="progress-check">
+    <h3>Progress Check ✅</h3>
+    <p>Example: A country invests in FDI and renewable energy. Identify two economic strategies and one sustainable development strategy.</p>
+
+    <label for="econ1">Economic Strategy 1</label>
+    <input type="text" id="econ1" placeholder="Enter answer">
+
+    <label for="econ2">Economic Strategy 2</label>
+    <input type="text" id="econ2" placeholder="Enter answer">
+
+    <label for="sust">Sustainable Development Strategy</label>
+    <input type="text" id="sust" placeholder="Enter answer">
+
+    <button onclick="checkAnswers()">Check Answers</button>
+    <div class="feedback" id="feedback"></div>
+  </div>
+</main>
+
+<script>
+function checkAnswers() {
+  const econ1 = document.getElementById('econ1').value.toLowerCase();
+  const econ2 = document.getElementById('econ2').value.toLowerCase();
+  const sust = document.getElementById('sust').value.toLowerCase();
+
+  let feedback = "";
+
+  const econCorrect = ['fdi','foreign direct investment','trade','export-led growth','aid','industrialization','tourism','technology'];
+  const sustCorrect = ['renewable energy','sustainable agriculture','eco-tourism','waste management','recycling','education','empowerment'];
+
+  let econCount = 0;
+  if (econCorrect.some(item => econ1.includes(item))) econCount++;
+  if (econCorrect.some(item => econ2.includes(item))) econCount++;
+
+  let sustCorrectFlag = sustCorrect.some(item => sust.includes(item));
+
+  if (econCount === 2 && sustCorrectFlag) {
+    feedback = "✅ All answers are correct! Well done.";
+  } else {
+    feedback = "❌ Some answers may be incorrect. Economic strategies could include: FDI, Trade, Aid, Industrialization, Tourism, Technology. Sustainable strategy examples: Renewable energy, Sustainable agriculture, Eco-tourism, Waste management, Education.";
+  }
+
+  document.getElementById('feedback').innerText = feedback;
+}
+</script>
+
+</body>
+</html>

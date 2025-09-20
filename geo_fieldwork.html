@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fieldwork & Skills 📊🧭 (IGCSE)</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e8f5e9;
+    color: #1b5e20;
+    margin: 0;
+    padding: 0;
+  }
+  header {
+    background-color: #2e7d32;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+  }
+  header nav a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  header nav a.active {
+    text-decoration: underline;
+  }
+  main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+  }
+  h1, h2 {
+    color: #2e7d32;
+  }
+  h3 {
+    color: #388e3c;
+    margin-top: 20px;
+  }
+  h4 {
+    color: #66bb6a;
+    margin-top: 15px;
+  }
+  p, ul, li {
+    line-height: 1.6;
+    margin: 6px 0;
+  }
+  code {
+    background: #c8e6c9;
+    padding: 2px 4px;
+    border-radius: 3px;
+  }
+  .progress-check {
+    margin-top: 30px;
+    padding: 20px;
+    background: #c8e6c9;
+    border-radius: 10px;
+  }
+  .progress-check label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+  }
+  .progress-check input {
+    width: 100%;
+    padding: 5px;
+    font-size: 1rem;
+  }
+  .progress-check button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: #2e7d32;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  .progress-check button:hover {
+    background: #66bb6a;
+  }
+  .feedback {
+    margin-top: 10px;
+    font-weight: bold;
+    white-space: pre-wrap;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>IGCSE Geography 🌍</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="geo.html" class="active">Geography</a>
+  </nav>
+</header>
+
+<main>
+<h2>Fieldwork & Skills 📊🧭 (IGCSE)</h2>
+
+<h3>1. Methods of Data Collection</h3>
+<h4>A. Primary Data</h4>
+<ul>
+  <li>Observation / field sketches – record physical features, land use, human activity.</li>
+  <li>Questionnaires / interviews – gather opinions or behavior patterns.</li>
+  <li>Measurements – river width/depth, flow, wind speed, temperature.</li>
+  <li>Sampling:
+    <ul>
+      <li>Random – reduces bias.</li>
+      <li>Systematic – e.g., every 10m along a transect.</li>
+      <li>Stratified – divide area into zones, sample proportionally.</li>
+    </ul>
+  </li>
+</ul>
+
+<h4>B. Secondary Data</h4>
+<ul>
+  <li>Maps, satellite images, census data, government reports.</li>
+</ul>
+<p><strong>Exam tip:</strong> Always justify why a method is suitable for the question.</p>
+
+<h3>2. Data Presentation</h3>
+<h4>Quantitative</h4>
+<ul>
+  <li>Tables – raw data clarity.</li>
+  <li>Graphs:
+    <ul>
+      <li>Bar, line, pie, histogram, scatter plots.</li>
+      <li>Choropleth & flow maps for density/movement.</li>
+    </ul>
+  </li>
+</ul>
+<h4>Qualitative</h4>
+<ul>
+  <li>Field sketches / diagrams, photographs, annotations.</li>
+</ul>
+<p><strong>Exam tip:</strong> Label axes, units, keys, and title.</p>
+
+<h3>3. Analysis & Interpretation</h3>
+<ul>
+  <li>Identify patterns, trends, anomalies, correlations.</li>
+  <li>Compare expected vs actual results.</li>
+  <li>Link physical/human processes to observed data.</li>
+</ul>
+
+<h3>4. Evaluation</h3>
+<ul>
+  <li>Reliability – accurate equipment, sufficient sample size.</li>
+  <li>Validity – method measures intended variable.</li>
+  <li>Limitations – weather, human error, accessibility, timing.</li>
+  <li>Improvements – larger sample, repeated measurements.</li>
+</ul>
+<p><strong>Exam tip:</strong> Justify improvements, e.g., “A larger sample along the transect reduces bias and improves reliability.”</p>
+
+<h3>5. Exam-writing Tips</h3>
+<ul>
+  <li>Distinguish primary vs secondary data.</li>
+  <li>Link data presentation → analysis → conclusion.</li>
+  <li>Use diagrams, maps, and graphs effectively.</li>
+  <li>Discuss accuracy, reliability, and improvements in evaluations.</li>
+</ul>
+
+<h3>Progress check — Practice Question</h3>
+<div class="progress-check">
+  <p>Scenario: You measure river width at 5 points along a transect. Your sample may not represent the whole river.</p>
+
+  <label for="method">Which sampling method would best improve reliability?</label>
+  <input type="text" id="method" placeholder="Enter answer (Random/Systematic/Stratified)">
+
+  <label for="data">Is the following Primary or Secondary data: Satellite image of river basin?</label>
+  <input type="text" id="data" placeholder="Enter answer">
+
+  <button onclick="checkAnswers()">Check Answers</button>
+  <div class="feedback" id="feedback"></div>
+</div>
+
+<script>
+function checkAnswers() {
+  const methodInput = document.getElementById('method').value.trim().toLowerCase();
+  const dataInput = document.getElementById('data').value.trim().toLowerCase();
+
+  let feedback = "";
+
+  if (methodInput === "systematic" && dataInput === "secondary") {
+    feedback = "✅ Both answers are correct! Well done.";
+  } else {
+    feedback = "❌ Some answers are incorrect. Correct answers:\nSampling method: Systematic\nData type: Secondary";
+  }
+
+  document.getElementById('feedback').innerText = feedback;
+}
+</script>
+
+</main>
+</body>
+</html>
